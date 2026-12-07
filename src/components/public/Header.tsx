@@ -22,7 +22,7 @@ export default function V2Header({
   const { open: mobileMenuOpen, setOpen: setMobileMenuOpen } = useMobileMenu();
 
   const phone = String(company.phone ?? '');
-  const hasTransparentHero = pathname === '/' || (pathname.startsWith('/projecten/') && pathname !== '/projecten');
+  const hasTransparentHero = pathname === '/';
 
   const navigation = [
     { name: copy.nav.home, href: '/' as const },

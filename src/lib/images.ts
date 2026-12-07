@@ -78,6 +78,25 @@ export const projectImages = {
     ],
     main: `${STORAGE_BASE}/gavere/01-zolder-balken.webp`,
   },
+  // Afgewerkte woning in Gavere. Bron: verkoopfoto's van Smart Brokers (dec 2026),
+  // watermerk weggesneden met hun toestemming. Geen straatnaam of luchtfoto:
+  // het adres mag nergens op de site te herleiden zijn.
+  gavereWoning: {
+    photos: [
+      `${STORAGE_BASE}/woning-gavere/01-leefruimte-boogramen.webp`,
+      `${STORAGE_BASE}/woning-gavere/02-leefruimte-boog.webp`,
+      `${STORAGE_BASE}/woning-gavere/03-eethoek-schuifraam.webp`,
+      `${STORAGE_BASE}/woning-gavere/04-keuken-eiland.webp`,
+      `${STORAGE_BASE}/woning-gavere/05-hal-houten-trap.webp`,
+      `${STORAGE_BASE}/woning-gavere/06-slaapkamer-zolder.webp`,
+      `${STORAGE_BASE}/woning-gavere/07-slaapkamer.webp`,
+      `${STORAGE_BASE}/woning-gavere/08-badkamer-inloopdouche.webp`,
+      `${STORAGE_BASE}/woning-gavere/09-terras.webp`,
+      `${STORAGE_BASE}/woning-gavere/10-tuin.webp`,
+      `${STORAGE_BASE}/woning-gavere/11-gevel.webp`,
+    ],
+    main: `${STORAGE_BASE}/woning-gavere/01-leefruimte-boogramen.webp`,
+  },
   wasstraat: {
     photos: [
       `${STORAGE_BASE}/visitatiestraat/01-ruwbouw-opening.webp`,
